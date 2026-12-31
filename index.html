@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fruit Slice Frenzy — ERA | CODE X</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header class="hero">
+    <div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="14" r="7"/><path d="M12 7c0-3 2-5 6-5 0 4-2 6-6 5Z"/></svg></div>
+    <div><p class="eyebrow">ERA | CODE X · BROWSER GAME</p><h1>Fruit Slice Frenzy</h1><p class="sub">Swipe to slice the fruit. Dodge every bomb.</p></div>
+  </header>
+
+  <section class="hud" aria-label="Game status">
+    <div class="stat"><span>Score</span><strong id="score">0</strong></div>
+    <div class="stat"><span>Combo</span><strong id="combo">×1</strong></div>
+    <div class="stat"><span>Lives</span><strong id="lives" aria-label="3 lives">●●●</strong></div>
+    <div class="stat"><span>Best</span><strong id="best">0</strong></div>
+  </section>
+
+  <section class="stage-wrap">
+    <canvas id="game" aria-label="Fruit slicing game canvas"></canvas>
+    <div class="overlay" id="overlay">
+      <h2 id="overlayTitle">Ready to slice?</h2>
+      <p id="overlayText">Drag your finger or mouse across fruit to cut it. A missed fruit or a sliced bomb costs one life.</p>
+      <button id="overlayBtn" class="btn primary" type="button">Start Game</button>
+    </div>
+  </section>
+
+  <section class="controls card">
+    <label for="difficulty">Difficulty</label>
+    <select id="difficulty">
+      <option value="easy">Easy — gentle tosses</option>
+      <option value="normal" selected>Normal — classic frenzy</option>
+      <option value="hard">Hard — fast and crowded</option>
+    </select>
+    <div class="btn-row">
+      <button id="startBtn" class="btn primary" type="button">Start</button>
+      <button id="pauseBtn" class="btn" type="button" disabled>Pause</button>
+      <button id="restartBtn" class="btn" type="button">Restart</button>
+    </div>
+    <p class="hint" id="status" role="status">Tip: slice 3 or more fruit in one swipe for combo bonus points.</p>
+  </section>
+
+  <section class="card how">
+    <h2>How to play</h2>
+    <ul>
+      <li><strong>Slice:</strong> swipe through fruit with touch or mouse.</li>
+      <li><strong>Combo:</strong> 3+ fruit in one swipe earns bonus points.</li>
+      <li><strong>Bombs:</strong> never slice a black bomb — it costs a life.</li>
+      <li><strong>Miss:</strong> fruit that falls off the bottom costs a life. You have 3 lives.</li>
+    </ul>
+  </section>
+
+  <footer class="brand">
+    <p>DEVELOPER : PROFESSOR | PARI</p>
+    <p>TEAM : ERA | FAMILY</p>
+    <p>OWNER : 923369562099</p>
+    <a class="join" href="https://whatsapp.com/channel/0029VbBGjOwHLHQS9vUIIl27" target="_blank" rel="noopener">★ Join WhatsApp Channel</a>
+  </footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
